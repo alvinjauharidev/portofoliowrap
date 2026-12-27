@@ -21,6 +21,7 @@ export const profile = {
   name: 'Alvin Jauhari',
   headline: 'Developer · Builder · Curious by default',
   bio: 'This portfolio is a snapshot of the ideas, projects, and experiments behind the work. The personal story and professional focus will be updated with owner-approved details.',
+  portrait: '/assets/images/alvin.png',
 }
 
 // Empty arrays are intentional until the portfolio owner supplies verified information.
