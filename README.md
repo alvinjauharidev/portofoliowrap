@@ -38,7 +38,7 @@ Vite prints the local development URL in the terminal.
 
 ## Content editing
 
-The initial typed portfolio data lives in [`src/data/portfolio.ts`](src/data/portfolio.ts). Update it with owner-approved information. Do not add unverified claims, metrics, model rankings, dates, or external links. The current project, AI workflow, experience, and contact content is placeholder-safe by design.
+Typed portfolio data lives in [`src/data/portfolio.ts`](src/data/portfolio.ts). Update it with owner-approved information. Do not add unverified claims, metrics, model rankings, dates, or external links. The current project, AI workflow, experience, and contact arrays are intentionally empty until confirmed; contact details and visual assets are optional fields.
 
 Presentation is in `src/App.tsx`; styling and responsive behavior are in `src/App.css` and `src/index.css`.
 
