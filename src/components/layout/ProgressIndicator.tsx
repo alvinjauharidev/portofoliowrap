@@ -4,6 +4,7 @@ export function ProgressIndicator() {
   const [progress, setProgress] = useState(0)
 
   useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     let frame = 0
     const updateProgress = () => {
       cancelAnimationFrame(frame)

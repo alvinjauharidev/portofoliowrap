@@ -9,7 +9,7 @@ export function initScrollAnimations() {
   media.add('(prefers-reduced-motion: no-preference)', () => {
     gsap.utils.toArray<HTMLElement>('[data-reveal]').forEach((element) => {
       gsap.fromTo(element,
-        { y: 24, autoAlpha: 0 },
+        { y: 24, autoAlpha: 0, immediateRender: false },
         {
           y: 0,
           autoAlpha: 1,

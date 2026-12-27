@@ -6,6 +6,17 @@ export function useChapterNavigation() {
 
   useEffect(() => {
     const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-chapter]'))
+    if (typeof IntersectionObserver === 'undefined') {
+      const updateActive = () => {
+        const marker = window.scrollY + window.innerHeight * 0.4
+        const current = [...sections].reverse().find((section) => section.offsetTop <= marker)
+        if (current) setActive(current.id)
+      }
+      updateActive()
+      window.addEventListener('scroll', updateActive, { passive: true })
+      return () => window.removeEventListener('scroll', updateActive)
+    }
+
     const observer = new IntersectionObserver((entries) => {
       const visible = entries
         .filter((entry) => entry.isIntersecting)
